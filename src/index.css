@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+/*
+  Design tokens. Each one becomes a set of Tailwind classes:
+  --color-ink gives you text-ink, bg-ink, border-ink and so on.
+  light-dark(a, b) uses a in light mode and b in dark mode.
+*/
+@theme {
+  --font-sans: 'B612', ui-sans-serif, system-ui, sans-serif;
+
+  --color-sky-top: light-dark(#8fd0f5, #12324f);
+  --color-sky-low: light-dark(#dff3fb, #3f6f8e);
+  --color-cloud: light-dark(#ffffff, #5b86a3);
+  --color-hill-far: light-dark(#9cc9b4, #24505a);
+  --color-hill: light-dark(#5f9f7c, #173c40);
+  --color-tarmac: light-dark(#38444d, #0b1a22);
+
+  --color-page: light-dark(#ffffff, #0d2231);
+  --color-ink: light-dark(#0c2536, #eaf5fb);
+  --color-soft: light-dark(#466072, #a5c0d0);
+  --color-line: light-dark(#cfdee7, #2a4659);
+  --color-field: light-dark(#eef6fa, #16314a);
+  --color-accent: light-dark(#c93410, #ff8a66);
+  --color-on-accent: light-dark(#ffffff, #2b0b02);
+}
+
+:root { color-scheme: light dark; }
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+button { cursor: pointer; }
