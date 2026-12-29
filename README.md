@@ -12,6 +12,8 @@ Built with React, TypeScript, Tailwind CSS and Vite. Tested with Vitest.
 npm install
 npm run dev
 ```
+## Access via browser
+https://flight-progression-fund.vercel.app/
 
 `npm test` runs the tests and `npm run build` makes the production version in `dist/`.
 
