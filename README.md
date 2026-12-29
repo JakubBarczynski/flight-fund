@@ -1,6 +1,6 @@
 # Flight fund
 
-A savings tracker for airline pilot training. Log money in or out and watch a plane
+A savings tracker built with AI tools for airline pilot training. Log money in or out and watch a plane
 climb through each stage, by either the **modular** or **integrated** route.
 Both routes share one pot of savings, so switching only changes the target.
 
